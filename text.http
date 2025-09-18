@@ -1,0 +1,38 @@
+###
+#
+# browse salesorder
+GET http://localhost:4004/odata/v4/catalog/SalesOrders
+###
+#browseshooes by id
+GET http://localhost:4004/odata/v4/catalog/SalesOrders(500009102)
+###
+#posting somethoing
+POST http://localhost:4004/odata/v4/catalog/SalesOrders
+Content-Type: application/json
+
+{
+    "soNumber": "5000092",
+    "orderDatee":"2021-06-15T19:34:03Z",
+    "customerName":"Puma",
+    "customerNumber":"30061112",
+    "poNumber":"2000000004",
+    "inquiryNumber":"30061115",
+    "totalOrderItems":5
+} 
+###update the data
+PATCH http://localhost:4004/odata/v4/catalog/SalesOrders(500009105)
+Content-Type: application/json
+
+{
+   "soNumber": "500009105",
+    "orderDatee":"2021-06-15T19:34:03Z",
+    "customerName":"Puma",
+    "customerNumber":"30061112",
+    "poNumber":"2000000003",
+    "inquiryNumber":"30061115",
+    "totalOrderItems":5  
+}
+###delete data
+DELETE http://localhost:4004/odata/v4/catalog/SalesOrders(456)
+
+

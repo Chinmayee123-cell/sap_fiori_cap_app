@@ -1,0 +1,231 @@
+<mvc:View controllerName="home.controller.shop_app"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+	xmlns:tnt="sap.tnt"
+	xmlns:smartForm="sap.ui.comp.smartform"
+	xmlns:smartField="sap.ui.comp.smartfield"
+	xmlns:html="http://www.w3.org/1999/xhtml"
+	xmlns:app="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1"
+	height="100%">
+    <Page id="page" title="{i18n>title}">
+    	
+		
+
+		<tnt:ToolHeader id="shellLikeToolHeaderOnlyMandatoryControls" class="sapUiTinyMargin sapUiLargeMarginTop">
+			<Image id="_IDGenImage1" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAlAMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAABwEEBQYIAwL/xABFEAABAwICBgUGCwUJAAAAAAABAAIDBAUGEQcSITFRcRMUQWGBCBUikZTRMjVCUlVic6GxssEWN3KSsyMlM0RFgpOiwv/EABkBAQADAQEAAAAAAAAAAAAAAAACAwQBBf/EACMRAQACAgIBBAMBAAAAAAAAAAABAgMREiExBDIzQRMjQiL/2gAMAwEAAhEDEQA/AJxREQEREBERAREQEVFVAREQEREBERAREQEREBERAREQERW9dWU9BSzVdZMyGnhaXySPOQaAg9yQFp2I9JeGbC98L6s1lSwkGCjAkLTwJzDR4lRRj7SbX4gklo7VLJQ2kHLNvoyzji457G/V9fdmdHWiltwp4briVj46d+ToKIHVLm9hf2gHgPHgr4xRWN3V89zqq7n011dTM6Oy4bdNlu15XOd/Kxp/FVbpWxZH6dTgubo9+YjnZ95YVLFutdBa6cU9toqekhG5kEYYPuV3koc6fVUoifuUaWbTLYqqYU91pau2y7i57deNp4EjaPEKQKa6UFZQ9epa2nmpNXW6dkgLMue5Y/EWFLJiGEsuluhkflk2drdWVnJ42hQLj/BNxwbJlDPNPaKl3oStJA1vmyAbM+B7e5SrWl51HSMzNU1YDxc3Fpu0kUTGQUlX0UDmk5yMyzDjzW2KGvJ4lP8Af8OZyHV3jx6QfoFMqhkrxtMQlSdxsREUEhERAREQEREBERBTNQNprxc643Q4fopCKKkcDUkH/Fl36p7m/jyUyYruzbFh24XR/wDloXOaOLtzR4khcnSyPllfLK8vkkcXved7nE5knxWn01NzylTltqNN00S4YZiPE7X1bA+hoQJpmEZh7tuo092Yz5NXSQUdaCra2kwZ10sykr53vJ7S1h1B+U+tSMq81uV08ddVERFUmLHX6z0t9tVTba9gfT1DNV3Fp7HDvB2rIqh3J4ENaEqKos2LMSWmsGU8EcbX95a52R8Q4HxUzBa9T4bbTY0qsQwzBoqqNsE0Op8J7TsfnyAHgthG5TvblO3KxqNCIig6IiICIiAiIgIiII4071hp8FMgacutVkcZ5DN3/lc+qdfKCaThq2O25Cv2/wDG9QV2Lf6f2Mub3Oo9HUTKTAVjacmAUTHuzO4kaxPrJWX89WrL4yovaGe9WGDRHUYMs4IDo30MQI7CCwLHXDRphCtpnQmx00BI2SU46Nze/MfqsU65Ttp702Dz1avpKi9oZ7089Wr6SovaGe9crYlsosN/r7S8iQ0suoHloGs0gFp9RCy2AsFSYzrKqnhqoaVtKxj3udHrlwcSNg2cFfOCsV5b6VfkmZ1p0o28WxxybcaMngJ2+9XUc0crdaJ7Xt4tcCFDz9BMHRZNvruk76Mav5lpWJ8BX7BbuutOtSg5ddonFpZ/ENhb9471CMdLdRZKbzHmHTKquccLaVMQWWdjK+d10os8nRTkdI0fVfv8Dn4KesO32gxFa4rjbJhJBJvB2OY7ta4dhCjfFanlKt4t4ZRERVpCIiAiIgIiICIiDQ9NNA6twHVSMGbqSWOfkAcifUSucl2BcKOG4UNRRVLdaGeN0b28WkZFcnX601NivFXa6wES00hbmR8NvyXDuIyK2emt1NWfNH26K0S1za7R/aXA+lBGadw4aji0fcAtwUJ6BMQthqKzD9RIG9MesUoJ3uA9No8AD4OU1hZ8teN5XUncOaNLzQ3SHdSB8LoiefRt9y2jyefja9/YQ/metY0wfvCufKL+m1bP5PPxte/sIfzPWq/wqK/Im8LyqqeGqp5IKmJksMjS17HjMOad4K9QqrC0uUcaWP8AZzFFfa26xiieHQud8qNwBbz35cwVn9D2IZrNi2Cjc89TuJEMrCdgf8h3PPZ4q+08tiGMaZzCOkNCzX/mdl+q0fDoccRWgMB1+vwauXHpGr0I/wB4u2X236dcBVVAqrz2oREQEREBERAREQFHmljAjsS0jbja2N87UzNUNzy6wz5pPEbSOZHapDVCF2tprO4cmNxpyBTT1druEc8DpKaspZMwSC10bx2EH8CuisAaQ7dimnjp53sprs1v9pTuOQk+sziO7eF74z0fWbFec07HU1flkKuEZOP8Q3OHPbwKiC+6KsU2iXXo4BcYWHNs1I7VeO/UJzB5ZrVNqZo1PUqYrak9eHtpgst0/bOuuHm6qNHKGak7Yi5hyYAdo3bR2rL+T0R53vgBGyCHPu9J612h0iYzw0W0tZPI9g2CG6QHPIcHHJx9ZWfptN1Ywaz7BROed7o6gtz/AOpUrRk4cdEcYtyTmrW53GktdFLWXCojgpom5vkecgFCVdpvvEjC2itlBTO7HyPdLl4eitHu1/v2Lqoddqqm4PbtbBCwlrOTGjLx3qmvp7f10nOSPp941v78TYlrLqQ5kUhDII3b2RtGQHPeT3krPaHLBLeMXwVbmHqluPTyPy2a+0Mbzz2+CYb0WYjvUzXVlObZSds1QM3kfVZnn68vFTxhnD1vw1a47fbIi2NvpOe7a6Rx3uce0q3JlrWvGqulJm3KWWCqiLG0CIiAiIgIiICIiAiIgIURBDmPNJN3sGLK61R0lBU0cQZqtmjOttaCcznt2ngr/RvfKDG9ZXw3DDNpgNLGx4fHEHa2sSO0dyjzTB+8K58ov6bVs/k8/G17+wh/M9a7UrGLaiLTN9Jbiw5Y4nZx2egaR2inZ7lkIYIoGakEbI2fNY0NH3L0VVk7XqAZKqIgIiICIiAiIgIiICIiAiIgIvmR7YmOe8hrGglxO4BapcdJGEaGlfMb5SzkDZHTPEj3dwA/VdiJnwIU0vPDtId1APweiB59G1bP5PTgLve257TTwnL/AHOUcYlvXn6/191eBGaqXXDNbPVaAA0c8gFmdGmLafCeJOt1es6kniME+ptLQXAh2Xbll6ieS3WrP4tMtZ/Zt08FVa7QY4wtXvhjpL9QvlmcGxxdKA9zjsA1TtzWxLBqY8tQiIgIiICIiAiIgIiICIiAiIg+XtD2lrgC07CCN6sBY7QP9LofZme5ZFEGP8yWj6LofZme5PMdp+i6H2ZnuWQRd3IsGWa1xyNkjttGx7Tm1zadgIPEHJXw3KqLgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiD/9k=" decorative="false" press="onLogoPressed" tooltip="Personal  Logo" width="60px" height="30px">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData11" priority="NeverOverflow"/>
+				</layoutData>
+			</Image>
+			<Title id="_IDGenTitle" text="Prоduct Name" wrapping="false">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData12" priority="Disappear"/>
+				</layoutData>
+			</Title>
+			<ToolbarSpacer id="_IDGenToolbarSpacer1" />
+			<Avatar id="_IDGenAvatar1" src="" displaySize="XS" press=".onAvatarPressed" tooltip="Profile">
+				<layoutData>
+					<OverflowToolbarLayoutData id="_IDGenOverflowToolbarLayoutData13" priority="NeverOverflow"/>
+				</layoutData>
+			</Avatar>
+		</tnt:ToolHeader>
+    	<Button id="_IDGenButton3"
+			text="Toggle Collapse/Expand"
+			icon="sap-icon://menu2"
+			press=".onCollapseExpandPress" />
+      <HBox id="_IDGenHBox4" >
+      <VBox id="_IDGenVBox6" >
+    <tnt:SideNavigation id="sideNavigation" selectedKey="walked" expanded="false">
+			<tnt:NavigationList id="_IDGenNavigationList">
+				<tnt:NavigationListItem id="_IDGenNavigationListItem1" text="Home" icon="sap-icon://home" press="onHome()" />
+				<tnt:NavigationListGroup id="_IDGenNavigationListGroup" text="New">
+					<tnt:NavigationListItem id="_IDGenNavigationListItem2" text="add" icon="sap-icon://add" press="onCreate()"/>
+					<tnt:NavigationListItem id="_IDGenNavigationListItem3" text="View" icon="sap-icon://detail-view"  press="onView()">
+						
+					</tnt:NavigationListItem>
+					
+				</tnt:NavigationListGroup>
+				
+				
+			</tnt:NavigationList>
+
+		</tnt:SideNavigation>
+    </VBox>
+ <VBox id="_IDGenVBox8" >
+
+	<Panel id="_IDGenPanel" width="auto" class="sapUiResponsiveMargin" accessibleRole="Region">
+  
+		<content>
+			<Table
+				id="myTable"
+				items="{/SalesOrders}">
+				<columns>
+					<Column id="_IDGenColumn">
+						<Text id="_IDGenText" text="soNumber" />
+					</Column>
+					<Column id="_IDGenColumn1">
+						<Text id="_IDGenText1" text="orderDatee" />
+					</Column>
+					<Column id="_IDGenColumn2">
+						<Text id="_IDGenText2" text="customerName" />
+					</Column>
+					<Column id="_IDGenColumn3">
+						<Text id="_IDGenText3" text="customerNumber" />
+					</Column>
+					<Column id="_IDGenColumn4">
+						<Text id="_IDGenText4" text="poNumber" />
+					</Column>
+					<Column id="_IDGenColumn5">
+						<Text id="_IDGenText5" text="inquiryNumber" />
+					</Column>
+					<Column id="_IDGenColumn6">
+						<Text id="_IDGenText6" text="totalOrderItems" />
+					</Column>
+						<Column id="_IDGenColumn7">
+						<Text id="_IDGenText70" text="Action" />
+					</Column>
+				</columns>
+				<items>
+					<ColumnListItem id="_IDGenColumnListItem">
+						<cells>
+							<Text id="_IDGenText7" text="{soNumber}" />
+							<Text id="_IDGenText8" text="{orderDatee}" />
+							<Text id="_IDGenText9" text="{customerName}" />
+							<Text id="_IDGenText10" text="{customerNumber}" />
+							<Text id="_IDGenText11" text="{poNumber}" />
+							<Text id="_IDGenText12" text="{inquiryNumber}" />
+							<Text id="_IDGenText13" text="{totalOrderItems}" />
+						  <Button id="_IDGenText14" text="..." press="onActionPressed($event)" />
+
+
+						</cells>
+					</ColumnListItem>
+				</items>
+			</Table>
+		</content>
+
+		</Panel>
+		</VBox>
+
+
+			<HBox id="_IDGenHBox" >
+		  <VBox id="_IDGenVBox7" >
+   	<Panel id="_IDGenPanel1" width="auto" class="sapUiResponsiveMargin" accessibleRole="Region"  visible="false">
+		<headerToolbar>
+			<OverflowToolbar id="_IDGenOverflowToolbar">
+				<Title id="_IDGenTitle1" text="Panel with picture"/>
+			</OverflowToolbar>
+		</headerToolbar>
+    <Breadcrumbs id="_IDGenBreadcrumbs1"  currentLocationText="Add new Items">
+    <Link id="_IDGenLink"  text="Master"></Link></Breadcrumbs>
+    <HBox id="_IDGenHBox1">
+       <VBox id="_IDGenVBox3" >
+           <Label id="_IDGenLabel2" text="SoNumber">
+           
+         </Label><Input id="_IDGenInput10" placeholder="Enter your sonumber"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox1" >
+           <Label id="_IDGenLabe2" text="OrderDatee">
+           
+         </Label><Input id="_IDGenInput1" placeholder="Enter your orderDatee"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox2" >
+           <Label id="_IDGenLabe3" text="CustomerName">
+           
+         </Label><Input id="_IDGenInput3" placeholder="Enter your customerName"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox4" >
+           <Label id="_IDGenLabel4" text="CustomerNumber">
+           
+         </Label><Input id="_IDGenInput4" placeholder="Enter your customerNumber"></Input>
+    </VBox>
+ 
+   
+       <VBox id="_IDGenVBox20" >
+           <Label id="_IDGenLabel00" text="PoNumber">
+           
+         </Label><Input id="_IDGenInput2" placeholder="Enter your PoNumber"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox40" >
+           <Label id="_IDGenLabel9" text="InquiryNumber">
+           
+         </Label><Input id="_IDGenInput5" placeholder="Enter your inquiryNumber"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox" >
+           <Label id="_IDGenLabel" text="totalOrderItems">
+           
+         </Label><Input id="_IDGenInput" placeholder="Enter your totalOrderItems"></Input>
+    </VBox>
+    </HBox>
+    <HBox id="_IDGenHBox2" >
+       <VBox id="_IDGenVBox5" >
+          <Button id="_IDGenButton1" press="submit" text="submit"></Button>
+       </VBox>
+    </HBox>
+	
+    </Panel>
+	
+    </VBox>
+
+		</HBox>
+		   	<Panel id="_IDGenPanel10" width="auto" class="sapUiResponsiveMargin" accessibleRole="Region"  visible="false">
+		<headerToolbar>
+			<OverflowToolbar id="_IDGenOverflowToolbar0">
+				<Title id="_IDGenTitle10" text="Panel with picture"/>
+			</OverflowToolbar>
+		</headerToolbar>
+    <Breadcrumbs id="_IDGenBreadcrumbs10"  currentLocationText="Add new Items">
+    <Link id="_IDGenLink0"  text="Master"></Link></Breadcrumbs>
+    <HBox id="_IDGenHBox10">
+       <VBox id="_IDGenVBox30" >
+           <Label id="_IDGenLabel20" text="SoNumber">
+           
+         </Label><Input id="_IDGenInput100" placeholder="Enter your sonumber"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox10" >
+           <Label id="_IDGenLabe20" text="OrderDatee">
+           
+         </Label><Input id="_IDGenInput1000" placeholder="Enter your orderDatee"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox200" >
+           <Label id="_IDGenLabe30" text="CustomerName">
+           
+         </Label><Input id="_IDGenInput30" placeholder="Enter your customerName"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox400" >
+           <Label id="_IDGenLabel40" text="CustomerNumber">
+           
+         </Label><Input id="_IDGenInput40" placeholder="Enter your customerNumber"></Input>
+    </VBox>
+ 
+   
+       <VBox id="_IDGenVBox2080" >
+           <Label id="_IDGenLabel000" text="PoNumber">
+           
+         </Label><Input id="_IDGenInput20" placeholder="Enter your PoNumber"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox4009" >
+           <Label id="_IDGenLabel99" text="InquiryNumber">
+           
+         </Label><Input id="_IDGenInput50" placeholder="Enter your inquiryNumber"></Input>
+    </VBox>
+     <VBox id="_IDGenVBox0" >
+           <Label id="_IDGenLabel0" text="totalOrderItems">
+           
+         </Label><Input id="_IDGenInput00" placeholder="Enter your totalOrderItems"></Input>
+    </VBox>
+    </HBox>
+    <HBox id="_IDGenHBox20" >
+       <VBox id="_IDGenVBox58" >
+          <Button id="_IDGenButton18" press="UpdateItem" text="Update"></Button>
+       </VBox>
+    </HBox>
+	
+    </Panel>
+	
+
+			</HBox>
+		
+		 
+    </Page>
+</mvc:View>
